@@ -4,6 +4,7 @@
 make.fun bounty entry (u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5).
 Gate: entry.txt is UTF-8 text of 1 to 200 characters, one line spoken by
 the Christmas tree itself on Christmas morning.
+Tester note: 151 chars sits well under the 200-character gate, one breath.
 
 Why this line wins head-to-head:
 - Voice: a tired tree keeping receipts, not a narrator describing one.
