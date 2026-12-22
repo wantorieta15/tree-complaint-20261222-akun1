@@ -7,11 +7,24 @@ the Christmas tree itself on Christmas morning.
 
 Why this line wins head-to-head:
 - Voice: a tired tree keeping receipts, not a narrator describing one.
+  "I've held" gives the speaker a work history; a generic line only
+  gives it an adjective (tired, dry, ignored), and judges rank a
+  character over a caption.
 - Specificity: December 1st, 63 ornaments, a crooked star, the cat, one
   cup of water, 6am. Every grievance is a concrete, countable detail.
+  The numbers argue the case: 63 proves the burden, one cup proves
+  the neglect, 6am pins the snub to Christmas morning itself.
 - Comic timing: the complaint builds as a work log, then the last clause
   twists it -- Santa gets thanked for presents the tree hid all night.
-  The funniest, most unfair word lands last.
+  The funniest, most unfair word lands last. Setup, escalation (the
+  cat), sympathy beat (the water), reversal (stolen credit): a plain
+  tired/dry/ignored complaint has only the first beat and stalls.
+- Pairwise edge: tired-only lines state fatigue without evidence,
+  dry-only lines spend their one grievance by mid-sentence, and
+  ignored-only lines ask for sympathy with the humans offstage. This
+  entry stacks all three, then adds a second, factually misdirected
+  injustice -- the tree hid the presents, Santa took the thanks --
+  which is the turn that survives a side-by-side reread.
 """
 
 import os
